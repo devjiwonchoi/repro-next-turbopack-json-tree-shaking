@@ -12,5 +12,5 @@
 
 ## Actual
 
-1. `un-used.json` is NOT tree-shaken and included in the build output.
-2. `used.json` is included in the build output. ✅
+1. `un-used.json` is not tree-shaken and included in the build output. :X:
+2. `used.json` is included in the build output. :O:
