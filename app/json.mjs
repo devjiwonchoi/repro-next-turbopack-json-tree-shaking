@@ -1,5 +1,5 @@
-import used from './used.json' with { type: 'json' }
+import used from './used.json'
 // imported, but not used
-import unUsed from './un-used.json' with { type: 'json' }
+import unUsed from './un-used.json'
 
 export { used }
